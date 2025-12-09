@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2fhcdrw2tad2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_gh23s"]
+size = Vector3(0.5, 4, 0.1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_110hn"]
+size = Vector2(14, 120)
+
+[node name="Paddle" type="CharacterBody2D"]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+scale = Vector2(30, 30)
+mesh = SubResource("BoxMesh_gh23s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_110hn")

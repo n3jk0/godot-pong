@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bevvp0anrdypq"]
+
+[ext_resource type="Script" uid="uid://tddxaerwfjia" path="res://Script/ball.gd" id="1_r2x04"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_hy6ho"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hy6ho"]
+radius = 7.0
+
+[node name="Ball" type="CharacterBody2D"]
+script = ExtResource("1_r2x04")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+scale = Vector2(15, 15)
+mesh = SubResource("SphereMesh_hy6ho")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_hy6ho")
